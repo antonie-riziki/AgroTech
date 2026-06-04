@@ -1,0 +1,12 @@
+{
+  "name": "agrotrace-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AgroTrace farmer and aggregator traceability ecosystem architecture and product blueprint.",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev-server.mjs dist 4173",
+    "check": "node scripts/check-content.mjs"
+  }
+}
